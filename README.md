@@ -1,21 +1,22 @@
-<img src="./banner.png" alt="Malik Nouman Arshad banner" width="100%" />
+<img src="./banner.png" alt="Nouman Arshad banner" width="100%" />
 
 <div align="center">
 
-# 🚀 Malik Nouman Arshad
+# 🚀 Nouman Arshad
 
-### Full-Stack Developer | Next.js · WordPress · TypeScript
+### Full-Stack Engineer | WordPress Team Lead | SaaS Builder
 
-<a href="https://github.com/MalikNoumanArshad">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Building+Next.js+products+and+PWAs;WordPress+plugins+that+explain+the+fix;Shop+tools%2C+POS%2C+and+billing+apps;AI-assisted+product+interfaces" alt="Typing animation" />
+<a href="https://noumanarshad.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Team+Lead%2C+WordPress+at+IKONIC;Shipping+SaaS+with+Next.js+%26+Supabase;FlipMetric+%C2%B7+SocialTools+%C2%B7+DarziMate+%C2%B7+NamazWaqt;Open+to+full-stack+and+lead+roles" alt="Typing animation" />
 </a>
 
 <br/>
 
+<a href="https://noumanarshad.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-noumanarshad.vercel.app-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/MalikNoumanArshad?tab=followers"><img src="https://img.shields.io/github/followers/MalikNoumanArshad?label=Followers&style=for-the-badge&color=36BCF7&logo=github" alt="Followers" /></a>
 <a href="https://github.com/MalikNoumanArshad?tab=repositories"><img src="https://img.shields.io/github/stars/MalikNoumanArshad?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=f7c948&logo=github" alt="Total Stars" /></a>
 <img src="https://komarev.com/ghpvc/?username=MalikNoumanArshad&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/badge/Stack-Next.js%20%C2%B7%20WordPress%20%C2%B7%20PHP-2ea44f?style=for-the-badge" alt="Stack" />
+<img src="https://img.shields.io/badge/Open%20to-Full--stack%20%26%20Lead%20roles-2ea44f?style=for-the-badge" alt="Open to work" />
 
 </div>
 
@@ -23,32 +24,33 @@
 
 ## 👨‍💻 About Me
 
-I’m **Malik Nouman Arshad**, a full-stack developer who turns shop, clinic, and team workflows into software people can actually run: WordPress plugins, Next.js products, and business apps.
+I’m **Nouman Arshad**, a full-stack engineer and WordPress Team Lead. By day I run delivery at [IKONIC](https://noumanarshad.vercel.app/): plans, sprints, reviews, and releases. By night I design, build, and ship my own products, from the first schema to the last deploy.
 
 | | |
 |---|---|
-| 💼 **Role** | Full-Stack Developer |
-| ⚙️ **Backend** | PHP · Node.js · MySQL · PostgreSQL · Supabase |
-| 🎨 **Frontend** | TypeScript · React · Next.js · Tailwind CSS |
-| 🧩 **Platforms** | WordPress plugins & themes · PWAs · Flutter |
-| 💳 **Product** | Stripe billing · POS · invoices · ledgers |
-| 🌱 **Focus** | Useful software for shops, clinics, and teams |
-| 💬 **Motto** | *Ship the tool the shop can use tomorrow.* |
+| 💼 **Role** | Team Lead — WordPress at IKONIC · Full-stack engineer |
+| 🌐 **Portfolio** | [noumanarshad.vercel.app](https://noumanarshad.vercel.app/) |
+| ⚙️ **Products** | Next.js · TypeScript · Supabase · Postgres + RLS |
+| 🧩 **Client work** | WordPress · WooCommerce · PHP · custom themes & plugins |
+| 📅 **Experience** | 4.5+ years shipping production web, from 2022 |
+| 🎓 **Education** | BS Computer Science · University of Sargodha · 2018–2022 |
+| 💬 **Motto** | *Own the lifecycle. One owner, no hand-off gaps.* |
 
 ### 🔭 What I'm Doing Right Now
 
-- 🩺 Shipping **[HealthWarden](https://github.com/MalikNoumanArshad/healthwarden)** — an open-source WordPress plugin that finds broken links, missing images, outdated plugins, performance problems, and PHP errors, then points to the safest fix
-- 🫀 Building **[EchoScan](https://github.com/MalikNoumanArshad/echoscan)** — a clickable prototype of an AI-assisted echocardiography platform with doctor, research, and user portals
-- 🧵 Product work on shop software: a tailoring PWA, a fabric-shop billing app, a boutique POS, and a property flip calculator
+- 👔 Leading the WordPress team at **IKONIC** — delivery from the first client call to production release, including code review, Git workflow, and PHP standards
+- 🏠 Running **[FlipMetric](https://flipmetric.app)** — a real-estate deal analysis SaaS: 16 calculators and county defaults for all 3,144 US counties
+- 🧰 Running **[SocialTools](https://socialtools.online)** — 119 free social and SEO tools, no account required
+- 🧵 Running **[DarziMate](https://darzimate.com)** — a multi-tenant tailor shop system — and **[NamazWaqt](https://play.google.com/store/apps/details?id=com.namazwaqt.com)** on Google Play
 
 ### 💼 How I Can Help You
 
 | 🛠 Service | ✅ What you get |
 |---|---|
-| **WordPress** | Plugins and themes that stay on your site and explain the next step in plain language |
-| **Product interfaces** | Next.js apps with role-based dashboards, auth, and layouts that work on a phone |
-| **Shop software** | Billing, inventory, measurements, payroll, and receipts that can be shared on WhatsApp |
-| **AI-assisted screens** | Interfaces around analysis, captions, catalogues, and video review |
+| **WordPress delivery** | Custom themes, plugins, and WooCommerce, reviewed and released with a team standard |
+| **SaaS products** | Next.js apps on Supabase: auth, row-level security, billing, and a deploy you can hand to users |
+| **Technical leadership** | Plans, sprints, code review, and a Git workflow a new developer can onboard onto |
+| **Headless & APIs** | WordPress over REST or GraphQL, plus Node.js and MySQL back ends |
 
 ---
 
@@ -56,34 +58,35 @@ I’m **Malik Nouman Arshad**, a full-stack developer who turns shop, clinic, an
 
 <div align="center">
 
-**Backend**
+**Products**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="42" height="42" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="42" height="42" />
 </p>
 
-**Platforms & tools**
+**WordPress & client work**
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" alt="WordPress" title="WordPress" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" title="WooCommerce" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" title="GraphQL" width="42" height="42" />
+</p>
+
+**Shipping**
+
+<p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="42" height="42" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="42" height="42" />
 </p>
 
 </div>
@@ -105,34 +108,45 @@ I’m **Malik Nouman Arshad**, a full-stack developer who turns shop, clinic, an
 
 </div>
 
-> 🔗 *Live contribution graph, streaks, trophies, and language breakdown — powered by [github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards), [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats), and [github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy).*
-
 ---
 
-## 📦 Open Source Projects
+## 📦 Products
 
-> ⭐ If one of these saves you time, a star helps others find it.
+> Four products. Built and run solo. Details and screenshots live on the [portfolio](https://noumanarshad.vercel.app/).
 
-| Project | Description | Stats |
+| Product | What it does | Live |
 |---|---|---|
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" width="18" alt="WordPress" /> [**healthwarden**](https://github.com/MalikNoumanArshad/healthwarden) | Free WordPress plugin that finds broken links, missing images, 404s, outdated plugins and themes, performance problems, and PHP errors — and recommends the safest fix. It never changes the site on its own. | [Stars](https://img.shields.io/github/stars/MalikNoumanArshad/healthwarden?style=flat-square) [Last commit](https://img.shields.io/github/last-commit/MalikNoumanArshad/healthwarden?style=flat-square) |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="18" alt="Next.js" /> [**echoscan**](https://github.com/MalikNoumanArshad/echoscan) | Clickable prototype of an AI-assisted echocardiography platform. Doctor, research, and user portals share one Next.js architecture. Sample data only — no clinical backend. | [Stars](https://img.shields.io/github/stars/MalikNoumanArshad/echoscan?style=flat-square) [Last commit](https://img.shields.io/github/last-commit/MalikNoumanArshad/echoscan?style=flat-square) |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" width="18" alt="WordPress" /> [**ikonic**](https://github.com/MalikNoumanArshad/ikonic) | Custom WordPress portfolio theme: sticky header, multi-level navigation, a project post type, archive search, and a REST endpoint for projects. | [Stars](https://img.shields.io/github/stars/MalikNoumanArshad/ikonic?style=flat-square) [Last commit](https://img.shields.io/github/last-commit/MalikNoumanArshad/ikonic?style=flat-square) |
+| [**FlipMetric**](https://flipmetric.app) | Real-estate deal analysis. Buy, negotiate, or pass, with 16 calculators — flip ROI, MAO, DSCR, cap rate, BRRRR, IRR — and defaults for every US county. | [flipmetric.app](https://flipmetric.app) |
+| [**SocialTools**](https://socialtools.online) | 119 free social and SEO tools for creators. Fast, private, no account. | [socialtools.online](https://socialtools.online) |
+| [**DarziMate**](https://darzimate.com) | Tailor shop system: customers, measurements, orders, and payments. Multi-tenant, row-level security, English and Roman Urdu. | [darzimate.com](https://darzimate.com) |
+| [**NamazWaqt**](https://play.google.com/store/apps/details?id=com.namazwaqt.com) | Prayer times, Qibla compass, and Tasbih counter. Location-based times and notifications. | [Google Play](https://play.google.com/store/apps/details?id=com.namazwaqt.com) |
 
 ---
 
-## 🛠 Selected Product Work
+## 🧩 Client Work
 
-These are product builds on this account. The repositories are private; the descriptions are the public summary.
+Six projects led or built for agencies and direct clients. The write-ups are on the [portfolio](https://noumanarshad.vercel.app/).
 
-| Product | What it does |
-|---|---|
-| **DarziMate** | Mobile-first tailoring PWA: customers, measurement history, stitching orders, payments, expenses, employees, and payroll. Next.js, Tailwind, Supabase. |
-| **Gaz Hisab** | Billing PWA for a fabric shop that sells by the gaz. Live totals, quiet profit, stock, and the day’s khata shared to WhatsApp. Works when the internet drops. |
-| **Atelier POS** | Boutique point of sale: cashier terminal, size and colour inventory, returns, register sessions, receipts, and role-based access. |
-| **FlipMetric** | Flip and rental calculator. Visitors get a buy / negotiate / pass verdict; paid plans add reports, PunchList renovations, and Stripe billing. |
-| **Wickly** | Educational workspace for reading Pakistan Stock Exchange charts and notes. It describes stored numbers. It does not recommend trades. |
-| **SocialTools** | Free social utilities: hashtag, caption, and bio generators, plus client-side resizer, font, QR, emoji, and engagement tools. |
+| Project | Role | What shipped |
+|---|---|---|
+| **Acoustic Pod Configurator** | Project Lead · team of 3 | Interactive 3D configurator on WordPress |
+| **Store + employee portal** | Project Lead | WooCommerce store with a role-based employee portal |
+| **Family ed-tech platform** | Technical Lead | Phonics reading product suite. 12,000+ parents in 100+ cities |
+| **Ejaz Khan Photography** | Sole developer | WooCommerce, custom photography calculators, and AI automation |
+| **Team-uniform e-commerce** | Developer | Custom WordPress and quote flows. 7,000+ teams outfitted by the client |
+| **Coaching & tutoring marketplace** | Bubble.io developer | Two-sided marketplace connecting families with coaches and tutors |
+
+---
+
+## 💼 Experience
+
+| When | Role | Where |
+|---|---|---|
+| Jun 2026 — Present · On-site | **Team Lead — WordPress** | IKONIC. Promoted after 11 months. Delivery, code review, Git workflow, and PHP standards. |
+| Jul 2025 — May 2026 · On-site | **Full-Stack WordPress Developer** | IKONIC. Themes, plugins, WooCommerce, and React, with page speed, security, and SEO. |
+| Mar 2025 — Jun 2025 · Remote | **Technical Lead & Full-Stack Developer** | FabLearner. Remote team, plus production code in Next.js, Node.js, PHP, and MySQL. |
+| Apr 2023 — Mar 2025 · On-site | **Full-Stack Developer** | Codistan Ventures. WordPress, headless Next.js, and Bubble.io. Introduced code review and mentored juniors. |
+| Apr 2022 — Apr 2023 · Remote | **WordPress Developer** | Kafa Consultancy · Impulse Media Solution. Custom themes, payments, forms, and API integrations. |
 
 ---
 
@@ -153,15 +167,18 @@ These are product builds on this account. The repositories are private; the desc
 
 <div align="center">
 
+<a href="https://noumanarshad.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Nouman%20Arshad-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/malik-nouman-arshad"><img src="https://img.shields.io/badge/LinkedIn-malik--nouman--arshad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://wa.me/923410536480"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="mailto:maliknoumanarshad@gmail.com"><img src="https://img.shields.io/badge/Email-maliknoumanarshad-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://noumanarshad.vercel.app/resume-nouman-arshad.pdf"><img src="https://img.shields.io/badge/Resume-PDF-555555?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
 <a href="https://github.com/MalikNoumanArshad"><img src="https://img.shields.io/badge/GitHub-MalikNoumanArshad-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<a href="https://github.com/MalikNoumanArshad/healthwarden"><img src="https://img.shields.io/badge/WordPress-HealthWarden-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="HealthWarden" /></a>
-<a href="https://github.com/MalikNoumanArshad/echoscan"><img src="https://img.shields.io/badge/Next.js-EchoScan-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="EchoScan" /></a>
 
-**💡 Building a shop tool, a WordPress plugin, or a product interface? Open an issue on a public repo.**
+**Open to full-stack and lead roles, and to selected product collaborations.** I usually reply within a day.
 
 <br/>
 
-⚡ *Ship the tool the shop can use tomorrow.*
+⚡ *Own the lifecycle. One owner, no hand-off gaps.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0e75b6&height=100&section=footer" width="100%" alt="footer" />
 
